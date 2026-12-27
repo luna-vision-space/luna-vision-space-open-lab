@@ -1,28 +1,41 @@
-# Seol Luna · Luna Space
+# Luna Space / Open Lab
 
-**Independent design lab — from complexity to clarity.**
+**Seol Luna · Product & Multidisciplinary Designer**
 
-I design digital products, visual systems and web experiences, exploring the space between human-centered interaction, technology and visual identity.
+From complexity to clarity.
 
-This public repository is the index of my working laboratory: small public experiments, reusable tools and practical resources. Commercial projects and client materials stay private.
+I work across product UX, websites, visual identity and design systems. Luna Space is my independent design lab: a place to test ideas in the browser and share the parts others can use.
 
-## Explore the lab
+[Website](https://luna-space-vision.vercel.app/en/) · [Selected work](https://luna-space-vision.vercel.app/en/work/) · [LinkedIn](https://www.linkedin.com/in/lunaspacevision)
 
-| Public project | What it offers |
-| --- | --- |
-| [Live Matter](https://github.com/luna-vision-space/live-matter) | A real-time, pointer-reactive WebGL material experiment. Reusable shader, accessible fallback and standalone demo. |
-| [Design Fieldkit](https://github.com/luna-vision-space/design-fieldkit) | Practical templates and reference links for product decisions, UX quality, accessibility, and measurement. |
+## 01 / Experiments
 
-## Selected work & experience
+### Live Matter
 
-[Explore Luna Space](https://luna-space-vision.vercel.app/en/) · [Selected work](https://luna-space-vision.vercel.app/en/work/) · [한국어](https://luna-space-vision.vercel.app/ko/work/) · [Русский](https://luna-space-vision.vercel.app/ru/work/)
+<a href="https://github.com/luna-vision-space/live-matter"><img src="https://raw.githubusercontent.com/luna-vision-space/live-matter/main/poster.png" width="320" alt="Live Matter: a reflective lavender and silver shape rendered by the WebGL shader."></a>
+
+The entrance to Luna Space needed something visitors could play with, not just watch. Live Matter is a reflective surface that deforms in response to the pointer. The public version includes the GLSL shader, a small standalone demo, a still fallback and tests.
+
+[Interact with Matter on Luna Space](https://luna-space-vision.vercel.app/en/) · [Source & local demo](https://github.com/luna-vision-space/live-matter) · MIT
+
+## 02 / Tools for practice
+
+### Design Fieldkit
+
+A small set of working documents for the decisions that happen between a design brief and release.
+
+- [Design decision record](https://github.com/luna-vision-space/design-fieldkit/blob/main/templates/design-decision-record.md) — compare options and make the reasoning visible.
+- [Experience release checklist](https://github.com/luna-vision-space/design-fieldkit/blob/main/templates/experience-release-checklist.md) — review flows, edge cases and accessibility in the build.
+- [Experiment & measurement brief](https://github.com/luna-vision-space/design-fieldkit/blob/main/templates/experiment-measurement-brief.md) — connect a change to a testable outcome.
+
+[Browse the fieldkit and reference shelf](https://github.com/luna-vision-space/design-fieldkit) · CC BY 4.0
+
+## 03 / Selected work & contact
+
+I keep commercial deliverables and client materials private. The case studies on Luna Space show selected work.
+
+**Work:** [EN](https://luna-space-vision.vercel.app/en/work/) · [한국어](https://luna-space-vision.vercel.app/ko/work/) · [Русский](https://luna-space-vision.vercel.app/ru/work/)
 
 **Résumé:** [EN](https://luna-space-vision.vercel.app/assets/career/resume-en.pdf) · [KR](https://luna-space-vision.vercel.app/assets/career/resume-ko.pdf) · [RU](https://luna-space-vision.vercel.app/assets/career/resume-ru.pdf)
 
-**Elsewhere:** [LinkedIn](https://www.linkedin.com/in/lunaspacevision) · [Behance](https://www.behance.net/luna_space_vision) · [Instagram](https://www.instagram.com/luna.space.vision)
-
-Product design · Design systems · UX research · Web & visual design · Creative technology
-
-한국어: 디지털 제품, 웹 경험과 시각 시스템을 탐구하는 독립 디자인 랩입니다.
-
-Русский: независимая дизайн-лаборатория цифровых продуктов, веб-опыта и визуальных систем.
+**Other work:** [Behance](https://www.behance.net/luna_space_vision) · [Instagram](https://www.instagram.com/luna.space.vision) · [LinkedIn](https://www.linkedin.com/in/lunaspacevision)
