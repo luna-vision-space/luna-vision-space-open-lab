@@ -12,7 +12,7 @@ I work across product UX, websites, visual identity and design systems. Luna Spa
 
 ### Live Matter
 
-<a href="https://github.com/luna-vision-space/live-matter"><img src="https://raw.githubusercontent.com/luna-vision-space/live-matter/main/poster.png" width="320" alt="Live Matter: a reflective lavender and silver shape rendered by the WebGL shader."></a>
+<a href="https://github.com/luna-vision-space/live-matter"><img src="https://raw.githubusercontent.com/luna-vision-space/live-matter/main/preview.png" width="600" alt="Live Matter: a reflective lavender and silver shape rendered by the WebGL shader."></a>
 
 The entrance to Luna Space needed something visitors could play with, not just watch. Live Matter is a reflective surface that deforms in response to the pointer. The public version includes the GLSL shader, a small standalone demo, a still fallback and tests.
 
@@ -28,7 +28,7 @@ A small set of working documents for the decisions that happen between a design 
 - [Experience release checklist](https://github.com/luna-vision-space/design-fieldkit/blob/main/templates/experience-release-checklist.md) — review flows, edge cases and accessibility in the build.
 - [Experiment & measurement brief](https://github.com/luna-vision-space/design-fieldkit/blob/main/templates/experiment-measurement-brief.md) — connect a change to a testable outcome.
 
-[Browse the fieldkit and reference shelf](https://github.com/luna-vision-space/design-fieldkit) · CC BY 4.0
+[See a worked example](https://github.com/luna-vision-space/design-fieldkit/blob/main/examples/newsletter-signup.md) · [Browse Fieldkit](https://github.com/luna-vision-space/design-fieldkit) · CC BY 4.0
 
 ## 03 / Selected work & contact
 
