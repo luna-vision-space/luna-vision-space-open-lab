@@ -30,6 +30,14 @@ A small set of working documents for the decisions that happen between a design 
 
 [See a worked example](https://github.com/luna-vision-space/design-fieldkit/blob/main/examples/newsletter-signup.md) · [Browse Fieldkit](https://github.com/luna-vision-space/design-fieldkit) · CC BY 4.0
 
+### DesignOps Guidelines
+
+<a href="https://github.com/luna-vision-space/design-fieldkit/tree/main/designops"><img src="https://raw.githubusercontent.com/luna-vision-space/design-fieldkit/main/designops/assets/cover.png" width="600" alt="DesignOps Guidelines cover: handoff, implementation, design QA, and improvement."></a>
+
+My seven-module handbook for designers and engineers working together: implementation handoff, design updates, state contracts, design system governance, team practice and measuring outcomes.
+
+[Read the public handbook](https://github.com/luna-vision-space/design-fieldkit/tree/main/designops) · [한국어](https://github.com/luna-vision-space/design-fieldkit/blob/main/designops/README.ko.md) · CC BY 4.0
+
 ## 03 / Selected work & contact
 
 I keep commercial deliverables and client materials private. The case studies on Luna Space show selected work.
